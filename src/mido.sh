@@ -1136,6 +1136,7 @@ downloadFile() {
   local connections="${6:-1}"
 
   local domain parent
+  local request=()
   local msg="Downloading $web_desc"
   local console_msg="Downloading $desc"
 
@@ -1155,13 +1156,17 @@ downloadFile() {
 
   info "$console_msg..."
 
+  # SourceForge serves an HTML page instead of the file to browser agents.
+  [[ "${domain,,}" == *"sourceforge.net" ]] && request=( --user-agent "Wget" )
+
   downloadToFile \
     "$url" \
     "$iso" \
     "$msg" \
     "${size:-0}" \
     "$connections" \
-    "Y"
+    "Y" \
+    "${request[@]}"
 }
 
 tryDownload() {

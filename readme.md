@@ -140,6 +140,7 @@ For a complete graphical desktop experience, see [WinBoat](https://winboat.app),
   | `core11`  | Tiny11 Core      | 3.0 GB   |
   | `tiny11`  | Tiny11           | 5.3 GB   |
   | `tiny10`  | Tiny10           | 3.6 GB   |
+  | `nano11`  | Nano11           | 2.6 GB   |
   | `reactos` | ReactOS          | 0.1 GB   |
 
 > [!TIP]

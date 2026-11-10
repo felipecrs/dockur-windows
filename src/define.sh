@@ -121,6 +121,9 @@ parseVersion() {
     "tiny11" | "tiny 11" )
       VERSION="tiny11"
       DETECTED="win11x64" ;;
+    "nano11" | "nano 11" )
+      VERSION="nano11"
+      DETECTED="win11x64" ;;
     "tiny10" | "tiny 10" )
       VERSION="tiny10"
       DETECTED="win10x64-ltsc" ;;
@@ -162,6 +165,7 @@ printVersion() {
     "tiny11"* ) desc="Tiny 11" ;;
     "tiny10"* ) desc="Tiny 10" ;;
     "core11"* ) desc="Core 11" ;;
+    "nano11"* ) desc="Nano 11" ;;
     "reactos"* ) desc="ReactOS" ;;
     "win7"* ) desc="Windows 7" ;;
     "win8"* ) desc="Windows 8" ;;
@@ -368,6 +372,8 @@ fromFile() {
       id="tiny11" ;;
     "tiny10"* | "tiny_10"* )
       id="tiny10" ;;
+    "nano11"* | "nano_11"* )
+      id="nano11" ;;
     "reactos"* )
       id="reactos" ;;
     *"_serverhypercore_"* )
@@ -754,7 +760,7 @@ getRequiredMemory() {
   case "$id" in
     "win11"* )
       echo "2G" ;;
-    "tiny11"* | "core11"* )
+    "tiny11"* | "core11"* | "nano11"* )
       echo "2G" ;;
     "win10"* | "tiny10"* )
       echo "2G" ;;
@@ -788,7 +794,7 @@ getRequiredDisk() {
       echo "32G" ;;
     "tiny11"* )
       echo "8G" ;;
-    "core11"* )
+    "core11"* | "nano11"* )
       echo "4G" ;;
     "win10"* )
       echo "16G" ;;
@@ -1660,6 +1666,12 @@ getLink6() {
       size=3839819776
       sum="a11116c0645d892d6a5a7c585ecc1fa13aa66f8c7cc6b03bf1f27bd16860cc35"
       url="tiny-10-23-h2/tiny10%20x64%2023h2.iso"
+      ;;
+    "nano11" )
+      size=2640746496
+      sum="05b085867b03e53c9b5ddc6efcfedbacceba3030fae99144ae1ea3d7ba81121f"
+      host="https://downloads.sourceforge.net"
+      url="tiny-11-releases/Nano11-Pro-Latest/nano11-Latest-26300.9457-English-Pro-2026-11-10.iso"
       ;;
   esac
 

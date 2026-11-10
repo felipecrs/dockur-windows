@@ -262,6 +262,12 @@ jobs:
             minimum_build: 19041
             platform: x64
 
+          - name: Nano 11
+            version: "nano11"
+            expected_caption: Windows 11
+            minimum_build: 22000
+            platform: x64
+
     name: ${{ matrix.name }}
     uses: ./.github/workflows/settings.yml
     with:
