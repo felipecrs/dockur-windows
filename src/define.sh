@@ -1668,10 +1668,10 @@ getLink6() {
       url="tiny-10-23-h2/tiny10%20x64%2023h2.iso"
       ;;
     "nano11" )
-      size=2640746496
-      sum="05b085867b03e53c9b5ddc6efcfedbacceba3030fae99144ae1ea3d7ba81121f"
+      size=2640771072
+      sum="1e249f9ca76c7b87ef1f1cdb71388ab2e0722ae380e5a54c631fde7118b45fb8"
       host="https://downloads.sourceforge.net"
-      url="tiny-11-releases/Nano11-Pro-Latest/nano11-Latest-26300.9457-English-Pro-2026-11-10.iso"
+      url="tiny-11-releases/Nano11-Pro-Latest/nano11-Latest-26300.9457-English-Pro-2026-11-29.iso"
       ;;
   esac
 
